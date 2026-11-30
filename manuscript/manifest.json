@@ -1,0 +1,3217 @@
+{
+ "schema": "vigor-manuscript-pages-v1",
+ "title": "Cipher manuscript (Voynich manuscript)",
+ "holder": "Beinecke Rare Book and Manuscript Library, Yale University",
+ "callNumber": "Beinecke MS 408",
+ "source": {
+  "pdfUrl": "https://collections.library.yale.edu/pdfs/2002046.pdf",
+  "catalogUrl": "https://collections.library.yale.edu/catalog/2002046",
+  "pdfSha256": "b048d09835c66522cc7a6d93e3edf4693edacc403aa79f738c47a421d840f761",
+  "pdfBytes": 118428581,
+  "pdfPages": 214,
+  "pageSizePt": [
+   612.0,
+   792.0
+  ]
+ },
+ "extraction": "Each page image is the page's embedded JPEG copied byte for byte from the PDF (pdfimages -j, checked against the raw DCTDecode stream). No resizing or re-encoding. PDF page 1 is Yale's information page and is not included.",
+ "coordinates": "placementPt is [x, y, width, height] of the image on its PDF page in PDF points, origin bottom-left (PDF user space). A point (px, py) in image pixels, origin top-left, is at x = placement.x + px / width * placement.width and y = placement.y + (1 - py / height) * placement.height.",
+ "labels": "Folio labels from Yale's IIIF manifest https://collections.library.yale.edu/manifests/2002046 (canvas n = PDF page n + 1).",
+ "pages": [
+  {
+   "pdfPage": 2,
+   "label": "[Front cover]",
+   "image": "p002.jpg",
+   "width": 1517,
+   "height": 2000,
+   "bytes": 463720,
+   "sha256": "8664ff324b34625ca5169cefe34a0f4a6efdbd49bfde3434025eb6f7297dd2de",
+   "placementPt": [
+    58.10324,
+    50.0,
+    495.79352,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 3,
+   "label": "[Inside front cover]",
+   "image": "p003.jpg",
+   "width": 1481,
+   "height": 2000,
+   "bytes": 413654,
+   "sha256": "3a6460a5a06b675b68fd94e27559111d8503b932a69a3736ee6063563fe53074",
+   "placementPt": [
+    63.98608,
+    50.0,
+    484.02783,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 4,
+   "label": "1r",
+   "image": "p004.jpg",
+   "width": 1578,
+   "height": 2000,
+   "bytes": 514643,
+   "sha256": "cc4578ca3f4b7df3107b5fbd360d99d60105733401f5748a481c298255f81d79",
+   "placementPt": [
+    48.13507,
+    50.0,
+    515.72986,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 5,
+   "label": "1v",
+   "image": "p005.jpg",
+   "width": 1477,
+   "height": 2000,
+   "bytes": 529870,
+   "sha256": "2a9d4516c06a432c982895c383d6ffa55574bf6582704b504134d4dd1d5c45cf",
+   "placementPt": [
+    64.63972,
+    50.0,
+    482.72055,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 6,
+   "label": "2r",
+   "image": "p006.jpg",
+   "width": 1428,
+   "height": 2000,
+   "bytes": 504085,
+   "sha256": "ef74fd599387c3b82b796653b063f8e74dd26c3beb923021b16255bed1704187",
+   "placementPt": [
+    72.64694,
+    50.0,
+    466.70612,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 7,
+   "label": "2v",
+   "image": "p007.jpg",
+   "width": 1460,
+   "height": 2000,
+   "bytes": 552159,
+   "sha256": "c6bcf8b135e3fe7107bb1837a4409ba6770d89639e2695c245c2fb980e33c413",
+   "placementPt": [
+    67.41774,
+    50.0,
+    477.16452,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 8,
+   "label": "3r",
+   "image": "p008.jpg",
+   "width": 1428,
+   "height": 2000,
+   "bytes": 505115,
+   "sha256": "7f8118fcbcc44971546042490fc4816c7ffa043565610dc53c35d94af866e1e3",
+   "placementPt": [
+    72.64694,
+    50.0,
+    466.70612,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 9,
+   "label": "3v",
+   "image": "p009.jpg",
+   "width": 1455,
+   "height": 2000,
+   "bytes": 514069,
+   "sha256": "739f4af83a243b4b059904d521269c6794dd60fab9461b47eaec2b0beff7083e",
+   "placementPt": [
+    68.2348,
+    50.0,
+    475.5304,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 10,
+   "label": "4r",
+   "image": "p010.jpg",
+   "width": 1434,
+   "height": 2000,
+   "bytes": 512364,
+   "sha256": "5246463a21d10437fb2d997933ea820a386e97a67bebbad9baaa63868b0644b3",
+   "placementPt": [
+    71.66646,
+    50.0,
+    468.66708,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 11,
+   "label": "4v",
+   "image": "p011.jpg",
+   "width": 1458,
+   "height": 2000,
+   "bytes": 549214,
+   "sha256": "df102452841aec9cc681cf3fe988b13c90c3e2b6f9300c2524b690bb2105fe54",
+   "placementPt": [
+    67.74457,
+    50.0,
+    476.51086,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 12,
+   "label": "5r",
+   "image": "p012.jpg",
+   "width": 1416,
+   "height": 2000,
+   "bytes": 550188,
+   "sha256": "a0fd1c377dc8dc4a155073d065baaad4b326c5da530bc77b7ca70e431f72ab9f",
+   "placementPt": [
+    74.60789,
+    50.0,
+    462.78421,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 13,
+   "label": "5v",
+   "image": "p013.jpg",
+   "width": 1453,
+   "height": 2000,
+   "bytes": 547574,
+   "sha256": "b72aee3774bf62b5ea5855a1095bfd2ff7ec255d9025100253e3d2f8d65b27b0",
+   "placementPt": [
+    68.56163,
+    50.0,
+    474.87674,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 14,
+   "label": "6r",
+   "image": "p014.jpg",
+   "width": 1428,
+   "height": 2000,
+   "bytes": 528052,
+   "sha256": "22ec33d4ee66899bbaebff2e2f3364559e072d42e744118e7162683724dbc941",
+   "placementPt": [
+    72.64694,
+    50.0,
+    466.70612,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 15,
+   "label": "6v",
+   "image": "p015.jpg",
+   "width": 1450,
+   "height": 2000,
+   "bytes": 516833,
+   "sha256": "aaa540dd2a78e7d10f87e0f6812ef2fcab146aa0ab39955e7f75bb7780b175da",
+   "placementPt": [
+    69.05186,
+    50.0,
+    473.89627,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 16,
+   "label": "7r",
+   "image": "p016.jpg",
+   "width": 1428,
+   "height": 2000,
+   "bytes": 519171,
+   "sha256": "c3bed41b0a6c410cd113a2664884a3934fe0a0e17d233bc448fe966d1307dd7c",
+   "placementPt": [
+    72.64694,
+    50.0,
+    466.70612,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 17,
+   "label": "7v",
+   "image": "p017.jpg",
+   "width": 1478,
+   "height": 2000,
+   "bytes": 482757,
+   "sha256": "944b4eb4473c7f34f092bcf7a9b841f447542d03d24010e826f0e973de23a4a9",
+   "placementPt": [
+    64.4763,
+    50.0,
+    483.04739,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 18,
+   "label": "8r",
+   "image": "p018.jpg",
+   "width": 1430,
+   "height": 2000,
+   "bytes": 522565,
+   "sha256": "7a161d2817bf993e24e845b266de36403bd089d57cda5b47cbaee7d32ed29df2",
+   "placementPt": [
+    72.32013,
+    50.0,
+    467.35974,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 19,
+   "label": "8v",
+   "image": "p019.jpg",
+   "width": 1470,
+   "height": 2000,
+   "bytes": 485920,
+   "sha256": "0026db7a4942cda4cd5e64036c7de04e07acbf89a994df5fe72a18d56668a6ee",
+   "placementPt": [
+    65.78362,
+    50.0,
+    480.43277,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 20,
+   "label": "9r",
+   "image": "p020.jpg",
+   "width": 1440,
+   "height": 2000,
+   "bytes": 564828,
+   "sha256": "fef0f4c659bcb687c46ea182941265b1ca29650c3cd3bd0ac8e6d191d85601de",
+   "placementPt": [
+    70.68599,
+    50.0,
+    470.62802,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 21,
+   "label": "9v",
+   "image": "p021.jpg",
+   "width": 1481,
+   "height": 2000,
+   "bytes": 542874,
+   "sha256": "c4bc19cc374b3f1ebc29ee7e4786000c5f10feaeb527805b9ad159a3b25d0516",
+   "placementPt": [
+    63.98608,
+    50.0,
+    484.02783,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 22,
+   "label": "10r",
+   "image": "p022.jpg",
+   "width": 1439,
+   "height": 2000,
+   "bytes": 538368,
+   "sha256": "f82b5cf40b8ef9498adc2760b2931f71dcd92ee4474ac8ae55c2892f3d12fb1a",
+   "placementPt": [
+    70.8494,
+    50.0,
+    470.30121,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 23,
+   "label": "10v",
+   "image": "p023.jpg",
+   "width": 1495,
+   "height": 2000,
+   "bytes": 513583,
+   "sha256": "23aafc4f6f57500c17ef7c2080fb8b224624fb2d75998f7f20a2b653d05dd4ed",
+   "placementPt": [
+    61.6983,
+    50.0,
+    488.60339,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 24,
+   "label": "11r",
+   "image": "p024.jpg",
+   "width": 1427,
+   "height": 2000,
+   "bytes": 521005,
+   "sha256": "700cf98c79b20334301e381ad00bc9ca6f5cce70db614fbb45d625c1da586f41",
+   "placementPt": [
+    72.81035,
+    50.0,
+    466.3793,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 25,
+   "label": "11v",
+   "image": "p025.jpg",
+   "width": 1497,
+   "height": 2000,
+   "bytes": 573633,
+   "sha256": "0e51a19f29a1ab21493553eec4ede4444dd3215fdce17e439a1877603f2fcd7f",
+   "placementPt": [
+    61.37148,
+    50.0,
+    489.25705,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 26,
+   "label": "13r",
+   "image": "p026.jpg",
+   "width": 1397,
+   "height": 2000,
+   "bytes": 536328,
+   "sha256": "6f0dc936af3ca2930f065ead7a1788b51829d29bdc1421b8a6eabb776dfb490e",
+   "placementPt": [
+    77.71274,
+    50.0,
+    456.57452,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 27,
+   "label": "13v",
+   "image": "p027.jpg",
+   "width": 1492,
+   "height": 2000,
+   "bytes": 614730,
+   "sha256": "4b34d11846d879611e2fc85ceffe71d8ccc14b4d83dc51a2ad91b85e2ab10dae",
+   "placementPt": [
+    62.18854,
+    50.0,
+    487.62292,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 28,
+   "label": "14r",
+   "image": "p028.jpg",
+   "width": 1424,
+   "height": 2000,
+   "bytes": 614943,
+   "sha256": "e1f912ea4e27d86d22c03846b35995b3deef37f0e8a6c09603d0b520dba98424",
+   "placementPt": [
+    73.30058,
+    50.0,
+    465.39883,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 29,
+   "label": "14v",
+   "image": "p029.jpg",
+   "width": 1491,
+   "height": 2000,
+   "bytes": 541873,
+   "sha256": "822868365b1f755361043365f956e06862004f8d1ab2d4ddb20683afa01db7c3",
+   "placementPt": [
+    62.35194,
+    50.0,
+    487.29611,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 30,
+   "label": "15r",
+   "image": "p030.jpg",
+   "width": 1420,
+   "height": 2000,
+   "bytes": 505078,
+   "sha256": "df102ed8966a247629643b0fa14061869f410939d20b4a4f6f75a68f1d1f8422",
+   "placementPt": [
+    73.95425,
+    50.0,
+    464.09149,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 31,
+   "label": "15v",
+   "image": "p031.jpg",
+   "width": 1502,
+   "height": 2000,
+   "bytes": 561940,
+   "sha256": "679383b6e8628d3acbff0541fea2ce436f990f12db2da1e060bbb2b51b5667de",
+   "placementPt": [
+    60.55441,
+    50.0,
+    490.89117,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 32,
+   "label": "16r",
+   "image": "p032.jpg",
+   "width": 1415,
+   "height": 2000,
+   "bytes": 508640,
+   "sha256": "cb41c0ddea79134043be7a575a91c5ea17b4ee806ead1adbb6b674d4fd4a9cd6",
+   "placementPt": [
+    74.77132,
+    50.0,
+    462.45737,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 33,
+   "label": "16v",
+   "image": "p033.jpg",
+   "width": 1497,
+   "height": 2000,
+   "bytes": 579720,
+   "sha256": "15b22a9c59630b955450e096f9e539a97de3655f4723a4a3e8435f52f66b95e6",
+   "placementPt": [
+    61.37148,
+    50.0,
+    489.25705,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 34,
+   "label": "17r",
+   "image": "p034.jpg",
+   "width": 1415,
+   "height": 2000,
+   "bytes": 516644,
+   "sha256": "7974ccaf2944e85e117a357ba07242b6cccd9e4c8395b76857e2d9c89c6a3a04",
+   "placementPt": [
+    74.77132,
+    50.0,
+    462.45737,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 35,
+   "label": "17v",
+   "image": "p035.jpg",
+   "width": 1506,
+   "height": 2000,
+   "bytes": 528148,
+   "sha256": "d02f2c6a4d84973f34edd46cb3751d4c35e59a717a5ff97a2a41a371353ed7ae",
+   "placementPt": [
+    59.90076,
+    50.0,
+    492.19849,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 36,
+   "label": "18r",
+   "image": "p036.jpg",
+   "width": 1415,
+   "height": 2000,
+   "bytes": 472666,
+   "sha256": "0329c29ece75b7a5b8f166298c4b1691030f5a95b0378dc6dfa3d9a6f7072094",
+   "placementPt": [
+    74.77132,
+    50.0,
+    462.45737,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 37,
+   "label": "18v",
+   "image": "p037.jpg",
+   "width": 1505,
+   "height": 2000,
+   "bytes": 536821,
+   "sha256": "add634de386fd32cb2dd56fb44ef7587b1609fb32e35a7a4e6bd4046e72c59f1",
+   "placementPt": [
+    60.06418,
+    50.0,
+    491.87164,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 38,
+   "label": "19r",
+   "image": "p038.jpg",
+   "width": 1415,
+   "height": 2000,
+   "bytes": 481423,
+   "sha256": "88f1f5be9f57d85c16387398fc9bc729ea00b83ccd8beb6eff86d7ccfb6e9a72",
+   "placementPt": [
+    74.77132,
+    50.0,
+    462.45737,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 39,
+   "label": "19v",
+   "image": "p039.jpg",
+   "width": 1512,
+   "height": 2000,
+   "bytes": 541262,
+   "sha256": "a6fde0f8d9e10de1581d67a765c21611429975bbf41807e6fb2fa89d6401f1bc",
+   "placementPt": [
+    58.9203,
+    50.0,
+    494.15939,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 40,
+   "label": "20r",
+   "image": "p040.jpg",
+   "width": 1415,
+   "height": 2000,
+   "bytes": 526925,
+   "sha256": "e13fa9537620fd5993afadb62e0965f9da5e9180428cdc0771e1c6fa2c90ec71",
+   "placementPt": [
+    74.77132,
+    50.0,
+    462.45737,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 41,
+   "label": "20v",
+   "image": "p041.jpg",
+   "width": 1512,
+   "height": 2000,
+   "bytes": 538939,
+   "sha256": "bbc23214fcbe55fc53cf49e223be329d3beea5155c5897c5892cc6488e374f75",
+   "placementPt": [
+    58.9203,
+    50.0,
+    494.15939,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 42,
+   "label": "21r",
+   "image": "p042.jpg",
+   "width": 1415,
+   "height": 2000,
+   "bytes": 522674,
+   "sha256": "e8d4335f60e7ddf1bdd8adfb42f0cd6336c0165e96fc1365a358f9ddbcb49299",
+   "placementPt": [
+    74.77132,
+    50.0,
+    462.45737,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 43,
+   "label": "21v",
+   "image": "p043.jpg",
+   "width": 1512,
+   "height": 2000,
+   "bytes": 592810,
+   "sha256": "f18bfb23e4f41afaa2de745cacf068c9ca13a78fd81b41be25f21b0cd06d3760",
+   "placementPt": [
+    58.9203,
+    50.0,
+    494.15939,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 44,
+   "label": "22r",
+   "image": "p044.jpg",
+   "width": 1415,
+   "height": 2000,
+   "bytes": 543349,
+   "sha256": "a18777bee0f7771eda76decaf1dd942b880ec41526392b463901166365efb938",
+   "placementPt": [
+    74.77132,
+    50.0,
+    462.45737,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 45,
+   "label": "22v",
+   "image": "p045.jpg",
+   "width": 1501,
+   "height": 2000,
+   "bytes": 538204,
+   "sha256": "0a92da9c9f5190d20ce9ac35295c0cdaebbb2ad435e7df09299d13a2b9b586d8",
+   "placementPt": [
+    60.71782,
+    50.0,
+    490.56436,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 46,
+   "label": "23r",
+   "image": "p046.jpg",
+   "width": 1430,
+   "height": 2000,
+   "bytes": 565528,
+   "sha256": "f1cbfa0c298ff8f5d07798bcac8bdf44cedea5fc9d31be72231a92e2038ebbb4",
+   "placementPt": [
+    72.32013,
+    50.0,
+    467.35974,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 47,
+   "label": "23v",
+   "image": "p047.jpg",
+   "width": 1507,
+   "height": 2000,
+   "bytes": 553808,
+   "sha256": "6f97b0f3157cd0afea5f3cd0b7de90005672a2a675489be8b10bc9d8468add51",
+   "placementPt": [
+    59.73737,
+    50.0,
+    492.52527,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 48,
+   "label": "24r",
+   "image": "p048.jpg",
+   "width": 1446,
+   "height": 2000,
+   "bytes": 495640,
+   "sha256": "bc3bdc7586236ae58ec2a61b52fd1c13c3db99d10da035f065a6dae7ca3e1faa",
+   "placementPt": [
+    69.70552,
+    50.0,
+    472.58896,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 49,
+   "label": "24v",
+   "image": "p049.jpg",
+   "width": 1519,
+   "height": 2000,
+   "bytes": 562756,
+   "sha256": "93effdf49ffcbf46aee4a0dd704418df6b3ed5dd09e87b60b0ce01af759c95bb",
+   "placementPt": [
+    57.7764,
+    50.0,
+    496.4472,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 50,
+   "label": "25r",
+   "image": "p050.jpg",
+   "width": 1448,
+   "height": 2000,
+   "bytes": 484240,
+   "sha256": "ea8107d1c0fda8df1c0b3f9b49dec4e66af629ded800a1ec75e8b816de32f06f",
+   "placementPt": [
+    69.37869,
+    50.0,
+    473.24261,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 51,
+   "label": "25v",
+   "image": "p051.jpg",
+   "width": 1519,
+   "height": 2000,
+   "bytes": 576999,
+   "sha256": "54a4382a959e3440464a6e7bafbf28e252fc87f84f20751864e6e9ebe7325624",
+   "placementPt": [
+    57.7764,
+    50.0,
+    496.4472,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 52,
+   "label": "26r",
+   "image": "p052.jpg",
+   "width": 1457,
+   "height": 2000,
+   "bytes": 564779,
+   "sha256": "96a53f3bdceade79eda70646e82cdb30a3aa4ff5b8588d41992ebc69fcb5cf28",
+   "placementPt": [
+    67.90797,
+    50.0,
+    476.18405,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 53,
+   "label": "26v",
+   "image": "p053.jpg",
+   "width": 1512,
+   "height": 2000,
+   "bytes": 581942,
+   "sha256": "9aae5df2459a402a38620d412e26c5b609949dde0713fa0b45e9fac1a1906063",
+   "placementPt": [
+    58.9203,
+    50.0,
+    494.15939,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 54,
+   "label": "27r",
+   "image": "p054.jpg",
+   "width": 1447,
+   "height": 2000,
+   "bytes": 523630,
+   "sha256": "9e6ab181df63dc250433400bbcd1b7f361f75760d4e2e05d27d79c58fb2e2ce2",
+   "placementPt": [
+    69.5421,
+    50.0,
+    472.9158,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 55,
+   "label": "27v",
+   "image": "p055.jpg",
+   "width": 1512,
+   "height": 2000,
+   "bytes": 603518,
+   "sha256": "3ddb33406e49c42575c1df80c1467215748e88e4c9b5e3618703f45b48f4a778",
+   "placementPt": [
+    58.9203,
+    50.0,
+    494.15939,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 56,
+   "label": "28r",
+   "image": "p056.jpg",
+   "width": 1457,
+   "height": 2000,
+   "bytes": 567221,
+   "sha256": "d9422534b3bbc18bca773da2090f6a3efea59fcc790d9808a09c96fb342fefe0",
+   "placementPt": [
+    67.90797,
+    50.0,
+    476.18405,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 57,
+   "label": "28v",
+   "image": "p057.jpg",
+   "width": 1526,
+   "height": 2000,
+   "bytes": 543718,
+   "sha256": "5a969b37b4bdbe313d4027490b4d3741c3a6aedefe7da570dea5d6205175603d",
+   "placementPt": [
+    56.63251,
+    50.0,
+    498.73499,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 58,
+   "label": "29r",
+   "image": "p058.jpg",
+   "width": 1452,
+   "height": 2000,
+   "bytes": 537222,
+   "sha256": "cd5ec0d92110b2a41539950cbbb84c55473239aecd5b6590b7689ecaa6481c0f",
+   "placementPt": [
+    68.72504,
+    50.0,
+    474.54993,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 59,
+   "label": "29v",
+   "image": "p059.jpg",
+   "width": 1523,
+   "height": 2000,
+   "bytes": 613983,
+   "sha256": "77d9540515b7eb8baae8659a0b6607b6f9c2eeb6209cca05ab95c6de1ccbc653",
+   "placementPt": [
+    57.12276,
+    50.0,
+    497.75449,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 60,
+   "label": "30r",
+   "image": "p060.jpg",
+   "width": 1465,
+   "height": 2000,
+   "bytes": 600725,
+   "sha256": "65f9fa7ea0dc31e9cc5a5d5877f735ac37a1c3fe3e647c1a6abea2842bf5f11c",
+   "placementPt": [
+    66.60068,
+    50.0,
+    478.79865,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 61,
+   "label": "30v",
+   "image": "p061.jpg",
+   "width": 1512,
+   "height": 2000,
+   "bytes": 585995,
+   "sha256": "8b3e4e270f834ae10b4317c91e3fa2583d95395bdaff6ce11fbd12dc41a7d319",
+   "placementPt": [
+    58.9203,
+    50.0,
+    494.15939,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 62,
+   "label": "31r",
+   "image": "p062.jpg",
+   "width": 1452,
+   "height": 2000,
+   "bytes": 564745,
+   "sha256": "d5d1411ee6569eecf87d1403a8d745165822ffb67bd598c94a8a0d91470c6b02",
+   "placementPt": [
+    68.72504,
+    50.0,
+    474.54993,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 63,
+   "label": "31v",
+   "image": "p063.jpg",
+   "width": 1512,
+   "height": 2000,
+   "bytes": 605987,
+   "sha256": "443e092fe3165f6b6f507674545d86ad7ff4de1b7b0f90156173e8672cbc4a71",
+   "placementPt": [
+    58.9203,
+    50.0,
+    494.15939,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 64,
+   "label": "32r",
+   "image": "p064.jpg",
+   "width": 1466,
+   "height": 2000,
+   "bytes": 602800,
+   "sha256": "dd952a6ca4b80837ab00286eec156863d9525630c2f22826b6944e1302fc7126",
+   "placementPt": [
+    66.43727,
+    50.0,
+    479.12546,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 65,
+   "label": "32v",
+   "image": "p065.jpg",
+   "width": 1512,
+   "height": 2000,
+   "bytes": 572411,
+   "sha256": "99179006dd8f57ecebec64bf1894761e88ebe5286196c873cb415fab44727ffa",
+   "placementPt": [
+    58.9203,
+    50.0,
+    494.15939,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 66,
+   "label": "33r",
+   "image": "p066.jpg",
+   "width": 1478,
+   "height": 2000,
+   "bytes": 574788,
+   "sha256": "297d0ece40b5b7d8d3737bf5f4534f2a6ca261e9d42fe7e1672a8d13275e7fc9",
+   "placementPt": [
+    64.4763,
+    50.0,
+    483.04739,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 67,
+   "label": "33v",
+   "image": "p067.jpg",
+   "width": 1523,
+   "height": 2000,
+   "bytes": 620617,
+   "sha256": "ec571585e9ddfc07bf882f626b276c34989a3a5d2612cb884bd33445178514d8",
+   "placementPt": [
+    57.12276,
+    50.0,
+    497.75449,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 68,
+   "label": "34r",
+   "image": "p068.jpg",
+   "width": 1484,
+   "height": 2000,
+   "bytes": 645528,
+   "sha256": "d491e5785d24a6280f9adae96bd72a1569c3fc1a288185d9eb2221a8c0815548",
+   "placementPt": [
+    63.49585,
+    50.0,
+    485.0083,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 69,
+   "label": "34v",
+   "image": "p069.jpg",
+   "width": 1522,
+   "height": 2000,
+   "bytes": 598250,
+   "sha256": "83dd3fef7ba910dc6f3cac89daebc03ca0f7b40c2a32307fffec88d3393af742",
+   "placementPt": [
+    57.28618,
+    50.0,
+    497.42764,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 70,
+   "label": "35r",
+   "image": "p070.jpg",
+   "width": 1492,
+   "height": 2000,
+   "bytes": 561895,
+   "sha256": "dcac8cbc7e8be9c15460b8f4b2d9c3c4ad3f4c298b013f71f1ebc09431059d8b",
+   "placementPt": [
+    62.18854,
+    50.0,
+    487.62292,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 71,
+   "label": "35v",
+   "image": "p071.jpg",
+   "width": 1514,
+   "height": 2000,
+   "bytes": 586414,
+   "sha256": "61af7475730b219e9f9b8f470442fcbb9f8a746c0cce031329e91f6441eba1b4",
+   "placementPt": [
+    58.59346,
+    50.0,
+    494.81308,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 72,
+   "label": "36r",
+   "image": "p072.jpg",
+   "width": 1492,
+   "height": 2000,
+   "bytes": 546796,
+   "sha256": "5006c90dce17b8df48ce91c7edf4f81944444fb92ebd43ad1d68c6fa0f2d9fe6",
+   "placementPt": [
+    62.18854,
+    50.0,
+    487.62292,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 73,
+   "label": "36v",
+   "image": "p073.jpg",
+   "width": 1512,
+   "height": 2000,
+   "bytes": 589201,
+   "sha256": "3d1d84521505274b406719ab362a8a74e126ccfdbf17af57587971f54836203a",
+   "placementPt": [
+    58.9203,
+    50.0,
+    494.15939,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 74,
+   "label": "37r",
+   "image": "p074.jpg",
+   "width": 1492,
+   "height": 2000,
+   "bytes": 572902,
+   "sha256": "8017baab474143610a95e06908acc95abc3c2177d8088e0acfce6f957c859ec6",
+   "placementPt": [
+    62.18854,
+    50.0,
+    487.62292,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 75,
+   "label": "37v",
+   "image": "p075.jpg",
+   "width": 1529,
+   "height": 2000,
+   "bytes": 539582,
+   "sha256": "cba0b49395a8dea5c02488f370d61836bf923406fce402a5160a6e59c7029991",
+   "placementPt": [
+    56.14227,
+    50.0,
+    499.71545,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 76,
+   "label": "38r",
+   "image": "p076.jpg",
+   "width": 1492,
+   "height": 2000,
+   "bytes": 582086,
+   "sha256": "d797dc8837e22fd9313f8c65c30bb9094e7c3ed55c55ba6ef68eaac92013f85b",
+   "placementPt": [
+    62.18854,
+    50.0,
+    487.62292,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 77,
+   "label": "38v",
+   "image": "p077.jpg",
+   "width": 1529,
+   "height": 2000,
+   "bytes": 561268,
+   "sha256": "54039425e90b515ba577dafee38463e239b7af6b81285791126a20ea7c9b95ff",
+   "placementPt": [
+    56.14227,
+    50.0,
+    499.71545,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 78,
+   "label": "39r",
+   "image": "p078.jpg",
+   "width": 1492,
+   "height": 2000,
+   "bytes": 559621,
+   "sha256": "58d64594f1c15161a764552be35d1bbdec43d74d81d35532691934b8121bc835",
+   "placementPt": [
+    62.18854,
+    50.0,
+    487.62292,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 79,
+   "label": "39v",
+   "image": "p079.jpg",
+   "width": 1529,
+   "height": 2000,
+   "bytes": 626639,
+   "sha256": "52c62f614e47c5fa49479e47e844ff175b1f766af4f98cb5b73465ddf7652eb8",
+   "placementPt": [
+    56.14227,
+    50.0,
+    499.71545,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 80,
+   "label": "40r",
+   "image": "p080.jpg",
+   "width": 1496,
+   "height": 2000,
+   "bytes": 577796,
+   "sha256": "99f0d21f68bc202243ac29a8dae8acd6c49c9dfa63403c3b8d96f0d2fdf86c7e",
+   "placementPt": [
+    61.53488,
+    50.0,
+    488.93024,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 81,
+   "label": "40v",
+   "image": "p081.jpg",
+   "width": 1529,
+   "height": 2000,
+   "bytes": 611062,
+   "sha256": "586b42cee2ed77ecbe64c9ad82d9550c73626c751c64071529d4766804a3b1df",
+   "placementPt": [
+    56.14227,
+    50.0,
+    499.71545,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 82,
+   "label": "41r",
+   "image": "p082.jpg",
+   "width": 1517,
+   "height": 2000,
+   "bytes": 550891,
+   "sha256": "86c768c8c7c37d22a448b46d6bfe2d83e16ccd378ccddd4255ac2d96f2e74e71",
+   "placementPt": [
+    58.10324,
+    50.0,
+    495.79352,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 83,
+   "label": "41v",
+   "image": "p083.jpg",
+   "width": 1529,
+   "height": 2000,
+   "bytes": 585014,
+   "sha256": "8b072bf613b510b3577f2f0088fd5df3a98e2d4b1101508f371b5dc1929349b6",
+   "placementPt": [
+    56.14227,
+    50.0,
+    499.71545,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 84,
+   "label": "42r",
+   "image": "p084.jpg",
+   "width": 1519,
+   "height": 2000,
+   "bytes": 539995,
+   "sha256": "b6f28ebbdf40e6d130da827eb17147e5c7c37cc9716a3c81759c500faacea17a",
+   "placementPt": [
+    57.7764,
+    50.0,
+    496.4472,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 85,
+   "label": "42v",
+   "image": "p085.jpg",
+   "width": 1529,
+   "height": 2000,
+   "bytes": 555626,
+   "sha256": "fecabff6a09daa4b0f898b6a4af73865d31e8fac6c891f9c85878e40920b50ab",
+   "placementPt": [
+    56.14227,
+    50.0,
+    499.71545,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 86,
+   "label": "43r",
+   "image": "p086.jpg",
+   "width": 1513,
+   "height": 2000,
+   "bytes": 644184,
+   "sha256": "811c4e67b118da0a2985560ab65ba4f82e71c761355ac7d417996a9636ca8793",
+   "placementPt": [
+    58.75688,
+    50.0,
+    494.48624,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 87,
+   "label": "43v",
+   "image": "p087.jpg",
+   "width": 1529,
+   "height": 2000,
+   "bytes": 575722,
+   "sha256": "6cb203c255c2966b4f3782ad9f1fee93f1cb5ac20d95bf96bf40bd58cb699f1f",
+   "placementPt": [
+    56.14227,
+    50.0,
+    499.71545,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 88,
+   "label": "44r",
+   "image": "p088.jpg",
+   "width": 1502,
+   "height": 2000,
+   "bytes": 570315,
+   "sha256": "ca4306f55330d2f11cb136359d54807e15c0441522a3a8410237c6a1f4408034",
+   "placementPt": [
+    60.55441,
+    50.0,
+    490.89117,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 89,
+   "label": "44v",
+   "image": "p089.jpg",
+   "width": 1529,
+   "height": 2000,
+   "bytes": 550829,
+   "sha256": "669e99bb1f95a0441939cb0a2d1233c6f4ac5e40a37604278c54552ea71b6fd2",
+   "placementPt": [
+    56.14227,
+    50.0,
+    499.71545,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 90,
+   "label": "45r",
+   "image": "p090.jpg",
+   "width": 1523,
+   "height": 2000,
+   "bytes": 569341,
+   "sha256": "e5dc3149270086274b91b7ab933d9dafddeac4a493b3235e656717714d2678c2",
+   "placementPt": [
+    57.12276,
+    50.0,
+    497.75449,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 91,
+   "label": "45v",
+   "image": "p091.jpg",
+   "width": 1539,
+   "height": 2000,
+   "bytes": 629286,
+   "sha256": "0c32f14f606f31c5a39a1fece5f899313b0a99d8f62f099fe63c1606163c2317",
+   "placementPt": [
+    54.50815,
+    50.0,
+    502.9837,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 92,
+   "label": "46r",
+   "image": "p092.jpg",
+   "width": 1541,
+   "height": 2000,
+   "bytes": 601297,
+   "sha256": "56788419308f3fc5b56b12f0772b3bc5d7de645802d5d4b535c1dfb0717d4a4c",
+   "placementPt": [
+    54.18132,
+    50.0,
+    503.63736,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 93,
+   "label": "46v",
+   "image": "p093.jpg",
+   "width": 1559,
+   "height": 2000,
+   "bytes": 635431,
+   "sha256": "6546b16bbefe62a9da3d1a4d039d2396a94bb0d7e7bdc71c8e5c207ed51e9428",
+   "placementPt": [
+    51.2399,
+    50.0,
+    509.5202,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 94,
+   "label": "47r",
+   "image": "p094.jpg",
+   "width": 1521,
+   "height": 2000,
+   "bytes": 558063,
+   "sha256": "81d07118b4e1f8a385eed062664a93e22fcdc18d91591ff73d7e759d2a46fba4",
+   "placementPt": [
+    57.44957,
+    50.0,
+    497.10086,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 95,
+   "label": "47v",
+   "image": "p095.jpg",
+   "width": 1556,
+   "height": 2000,
+   "bytes": 546816,
+   "sha256": "cdded2c9374bad59fd3b69cd49202d3f5d5f0eb07283b873ab4942acd58b0467",
+   "placementPt": [
+    51.73015,
+    50.0,
+    508.5397,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 96,
+   "label": "48r",
+   "image": "p096.jpg",
+   "width": 1538,
+   "height": 2000,
+   "bytes": 594607,
+   "sha256": "535490b1ba95394c6eab72ac85bd0c7cb49fd60494927d725b0b0621a3aaf730",
+   "placementPt": [
+    54.67157,
+    50.0,
+    502.65686,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 97,
+   "label": "48v",
+   "image": "p097.jpg",
+   "width": 1565,
+   "height": 2000,
+   "bytes": 578298,
+   "sha256": "4122b8c47db35018d3ef0a6712b2bb367329254c7379419c94295f0385aceef1",
+   "placementPt": [
+    50.25941,
+    50.0,
+    511.48117,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 98,
+   "label": "49r",
+   "image": "p098.jpg",
+   "width": 1508,
+   "height": 2000,
+   "bytes": 557578,
+   "sha256": "9a1494e9e4d954f9520588314bc01233cc1a81356d606d90a77ee9784d3ea63a",
+   "placementPt": [
+    59.57394,
+    50.0,
+    492.85211,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 99,
+   "label": "49v",
+   "image": "p099.jpg",
+   "width": 1557,
+   "height": 2000,
+   "bytes": 638264,
+   "sha256": "a622edc1d80bbbf89fb9d66373e965781ce5c9d6f957980c791efe7e3de60f27",
+   "placementPt": [
+    51.56673,
+    50.0,
+    508.86655,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 100,
+   "label": "50r",
+   "image": "p100.jpg",
+   "width": 1514,
+   "height": 2000,
+   "bytes": 611200,
+   "sha256": "44f39c54f6b7b48b6d90a17889a6cb395d10f171efc01de8ebd56453ec7555b0",
+   "placementPt": [
+    58.59346,
+    50.0,
+    494.81308,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 101,
+   "label": "50v",
+   "image": "p101.jpg",
+   "width": 1561,
+   "height": 2000,
+   "bytes": 593102,
+   "sha256": "c5a1e7d2f8b963b11bc6256053d18c8850c23aae4ed1fc33b8b0a5cbba72191e",
+   "placementPt": [
+    50.91309,
+    50.0,
+    510.17383,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 102,
+   "label": "51r",
+   "image": "p102.jpg",
+   "width": 1506,
+   "height": 2000,
+   "bytes": 580455,
+   "sha256": "3209d1cdc9544ccd906530929aefb889f3c95f5ad0138bb37c1133e24d8abaf8",
+   "placementPt": [
+    59.90076,
+    50.0,
+    492.19849,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 103,
+   "label": "51v",
+   "image": "p103.jpg",
+   "width": 1553,
+   "height": 2000,
+   "bytes": 569574,
+   "sha256": "3aa494aac1e0ee5498591b5f6321d33090188eb88dae7f30ebb98f1e9444d5e4",
+   "placementPt": [
+    52.22038,
+    50.0,
+    507.55923,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 104,
+   "label": "52r",
+   "image": "p104.jpg",
+   "width": 1504,
+   "height": 2000,
+   "bytes": 556042,
+   "sha256": "7b5ae474a31083d4a5a56647a452ea2bb6116782fe1f8684646db995c27a351a",
+   "placementPt": [
+    60.2276,
+    50.0,
+    491.5448,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 105,
+   "label": "52v",
+   "image": "p105.jpg",
+   "width": 1557,
+   "height": 2000,
+   "bytes": 607053,
+   "sha256": "a6eb713421bd90e56cef641e561330131e9a082756c56a3c0d15509d4174fc8b",
+   "placementPt": [
+    51.56673,
+    50.0,
+    508.86655,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 106,
+   "label": "53r",
+   "image": "p106.jpg",
+   "width": 1507,
+   "height": 2000,
+   "bytes": 623688,
+   "sha256": "ed0d0223697c4307430f4d10e07b21fe5c4e8be43e5a439645f0e5854cd593e4",
+   "placementPt": [
+    59.73737,
+    50.0,
+    492.52527,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 107,
+   "label": "53v",
+   "image": "p107.jpg",
+   "width": 1560,
+   "height": 2000,
+   "bytes": 586883,
+   "sha256": "fe7e0e44db870f7af28532692158659fbf7e040250ca220487bf4c80b5275d0c",
+   "placementPt": [
+    51.07649,
+    50.0,
+    509.84702,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 108,
+   "label": "54r",
+   "image": "p108.jpg",
+   "width": 1502,
+   "height": 2000,
+   "bytes": 454384,
+   "sha256": "9684e34acc582566e281b9dbc36dbf54b64f8ebabc4f982460318480fb02171c",
+   "placementPt": [
+    60.55441,
+    50.0,
+    490.89117,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 109,
+   "label": "54v",
+   "image": "p109.jpg",
+   "width": 1591,
+   "height": 2000,
+   "bytes": 624638,
+   "sha256": "ddb163face55a2f932d42263292ef10cadbfd4477559408984909fc6b446b099",
+   "placementPt": [
+    46.01071,
+    50.0,
+    519.97858,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 110,
+   "label": "55r",
+   "image": "p110.jpg",
+   "width": 1494,
+   "height": 2000,
+   "bytes": 597580,
+   "sha256": "c1fb1cae335f71df8b6391e25c8e27974376f672f12d60b7d9a950996ad9bb8f",
+   "placementPt": [
+    61.86172,
+    50.0,
+    488.27655,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 111,
+   "label": "55v",
+   "image": "p111.jpg",
+   "width": 1581,
+   "height": 2000,
+   "bytes": 592884,
+   "sha256": "2629a7619617196412d4c3c190261aaddc94229094f2365deb206d502c61b87b",
+   "placementPt": [
+    47.64484,
+    50.0,
+    516.71033,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 112,
+   "label": "56r",
+   "image": "p112.jpg",
+   "width": 1507,
+   "height": 2000,
+   "bytes": 574868,
+   "sha256": "86aab8f29c74e3c15eae8a0d9ebd9b7b6fe6fb799215ab8882b5aa8d86140635",
+   "placementPt": [
+    59.73737,
+    50.0,
+    492.52527,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 113,
+   "label": "56v",
+   "image": "p113.jpg",
+   "width": 1581,
+   "height": 2000,
+   "bytes": 566806,
+   "sha256": "579d0540f6226c82d39d6f894497e1178271ed5a7127981faf8d4c0d710c7d9e",
+   "placementPt": [
+    47.64484,
+    50.0,
+    516.71033,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 114,
+   "label": "57r",
+   "image": "p114.jpg",
+   "width": 1512,
+   "height": 2000,
+   "bytes": 623691,
+   "sha256": "3b56a5fbbd48a7b6fb13ec7e5c0ae1b57c3a319b14b41f61f27060f774f279cd",
+   "placementPt": [
+    58.9203,
+    50.0,
+    494.15939,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 115,
+   "label": "57v",
+   "image": "p115.jpg",
+   "width": 1607,
+   "height": 2000,
+   "bytes": 571728,
+   "sha256": "5b3cc4f2bcd1d5a5f0fd5bc1e66e6fba415ee8792d4936e500afb92913769e05",
+   "placementPt": [
+    43.39612,
+    50.0,
+    525.20776,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 116,
+   "label": "58r",
+   "image": "p116.jpg",
+   "width": 1490,
+   "height": 2000,
+   "bytes": 572216,
+   "sha256": "776aa111a8e5fa281106580d49867cda506654534e65e2a39e8c6f3debf71a68",
+   "placementPt": [
+    62.51537,
+    50.0,
+    486.96927,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 117,
+   "label": "58v",
+   "image": "p117.jpg",
+   "width": 1585,
+   "height": 2000,
+   "bytes": 552751,
+   "sha256": "5b3e17b6d23e5701b3f2d5e73bb1bd4f28df256e43c2b4208939d7736e2bd993",
+   "placementPt": [
+    46.99118,
+    50.0,
+    518.01764,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 118,
+   "label": "65r",
+   "image": "p118.jpg",
+   "width": 1507,
+   "height": 2000,
+   "bytes": 575306,
+   "sha256": "761b1d8e75e337eb05bfd19ec8f8e114cc870ed9b4f76abf8487befbc84395b6",
+   "placementPt": [
+    59.73737,
+    50.0,
+    492.52527,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 119,
+   "label": "65v",
+   "image": "p119.jpg",
+   "width": 1597,
+   "height": 2000,
+   "bytes": 640466,
+   "sha256": "429ffd5c47404307ea1a8473447081e426458539d1bbd480cf2e3148ca28ecdd",
+   "placementPt": [
+    45.03021,
+    50.0,
+    521.93958,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 120,
+   "label": "66r",
+   "image": "p120.jpg",
+   "width": 1507,
+   "height": 2000,
+   "bytes": 622742,
+   "sha256": "6ca9218b3a86e1a176d456962b382b869d6ed04350d1f823d6a39ac666f2ec46",
+   "placementPt": [
+    59.73737,
+    50.0,
+    492.52527,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 121,
+   "label": "66v",
+   "image": "p121.jpg",
+   "width": 1590,
+   "height": 2000,
+   "bytes": 684341,
+   "sha256": "53334308b41665a289d71e18753ae2bf7b52813f510fdd94e473c50d23e7d0c3",
+   "placementPt": [
+    46.1741,
+    50.0,
+    519.65179,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 122,
+   "label": "67r",
+   "image": "p122.jpg",
+   "width": 2000,
+   "height": 1504,
+   "bytes": 512479,
+   "sha256": "9c50b58b37a13aee5044512ba1475aa993e2f9bf26ebaf224fb843d0fffd6917",
+   "placementPt": [
+    50.0,
+    184.31302,
+    512.0,
+    385.02399
+   ]
+  },
+  {
+   "pdfPage": 123,
+   "label": "67v",
+   "image": "p123.jpg",
+   "width": 2000,
+   "height": 1484,
+   "bytes": 484598,
+   "sha256": "56fa9eef8d7900971164154fa6018d99ce9863c066b7b7bf70a9b54cc99092fc",
+   "placementPt": [
+    50.0,
+    186.87302,
+    512.0,
+    379.90399
+   ]
+  },
+  {
+   "pdfPage": 124,
+   "label": "68r",
+   "image": "p124.jpg",
+   "width": 2000,
+   "height": 958,
+   "bytes": 258559,
+   "sha256": "a1b2fa192fbc1a7b44d66ed4b0cdc94e345ec27b7e09b37d44160814f69d89fb",
+   "placementPt": [
+    50.0,
+    254.20102,
+    512.0,
+    245.248
+   ]
+  },
+  {
+   "pdfPage": 125,
+   "label": "68v",
+   "image": "p125.jpg",
+   "width": 2000,
+   "height": 944,
+   "bytes": 272784,
+   "sha256": "922f77c7e26a25c2b69405c36248872cbb97f38f006f9e54d83c9a9bfac57b50",
+   "placementPt": [
+    50.0,
+    255.99301,
+    512.0,
+    241.664
+   ]
+  },
+  {
+   "pdfPage": 126,
+   "label": "69r",
+   "image": "p126.jpg",
+   "width": 1484,
+   "height": 2000,
+   "bytes": 529936,
+   "sha256": "b83b8ed490b1c092d22283f4e71c78bf4c31b4e57592a0d32550e5bcdcdc9614",
+   "placementPt": [
+    63.49585,
+    50.0,
+    485.0083,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 127,
+   "label": "69v and 70r",
+   "image": "p127.jpg",
+   "width": 2000,
+   "height": 873,
+   "bytes": 239318,
+   "sha256": "e4290baf10cc0ffda72fa0e4449d7bd8ba73f2136c28ad732c03fd7760de9c09",
+   "placementPt": [
+    50.0,
+    265.08102,
+    512.0,
+    223.48799
+   ]
+  },
+  {
+   "pdfPage": 128,
+   "label": "70v (part)",
+   "image": "p128.jpg",
+   "width": 2000,
+   "height": 1912,
+   "bytes": 720745,
+   "sha256": "4cca35b5f031cf45a634d03c11feeefd20dee925b521d4c7c677508f56c4f010",
+   "placementPt": [
+    50.0,
+    132.08902,
+    512.0,
+    489.47198
+   ]
+  },
+  {
+   "pdfPage": 129,
+   "label": "70v (part)",
+   "image": "p129.jpg",
+   "width": 1610,
+   "height": 2000,
+   "bytes": 592111,
+   "sha256": "67bb25a4708d1650c9eb1a478ed6cfa7157ca9fff1fe2546a6f979c54d396287",
+   "placementPt": [
+    42.90585,
+    50.0,
+    526.18829,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 130,
+   "label": "71r",
+   "image": "p130.jpg",
+   "width": 1485,
+   "height": 2000,
+   "bytes": 588555,
+   "sha256": "f76f85b91e598afd4b77c55f140b71cc6195375a0cb52c9459f303b0fdd2140c",
+   "placementPt": [
+    63.33243,
+    50.0,
+    485.33514,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 131,
+   "label": "71v and 72r",
+   "image": "p131.jpg",
+   "width": 2000,
+   "height": 681,
+   "bytes": 162048,
+   "sha256": "cdafebe0361f63b2f6dee945fb5042dc911e846879065880dd413a8c2a0188fa",
+   "placementPt": [
+    50.0,
+    289.65701,
+    512.0,
+    174.336
+   ]
+  },
+  {
+   "pdfPage": 132,
+   "label": "72v (part)",
+   "image": "p132.jpg",
+   "width": 2000,
+   "height": 1270,
+   "bytes": 413471,
+   "sha256": "20bef53a2fe2d6a9d19899d2dd1253c624dad7a7e646fe1baa9961fde37a1e68",
+   "placementPt": [
+    50.0,
+    214.26501,
+    512.0,
+    325.12
+   ]
+  },
+  {
+   "pdfPage": 133,
+   "label": "72v (part)",
+   "image": "p133.jpg",
+   "width": 1605,
+   "height": 2000,
+   "bytes": 654315,
+   "sha256": "433bf63fe01d22926c402355c7a5529ef9745363f278460d3f03084350802f86",
+   "placementPt": [
+    43.72293,
+    50.0,
+    524.55414,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 134,
+   "label": "73r",
+   "image": "p134.jpg",
+   "width": 1507,
+   "height": 2000,
+   "bytes": 565466,
+   "sha256": "20c4166f0ee0fcfb623470f11bfae501ed51f3913799fe12468a42ed78efa6e6",
+   "placementPt": [
+    59.73737,
+    50.0,
+    492.52527,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 135,
+   "label": "73v",
+   "image": "p135.jpg",
+   "width": 1600,
+   "height": 2000,
+   "bytes": 590938,
+   "sha256": "8539a3f1160421d784987a098fb8d6de31fa9904e0309e876edbd21e25735d6c",
+   "placementPt": [
+    44.53998,
+    50.0,
+    522.92004,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 136,
+   "label": "75r",
+   "image": "p136.jpg",
+   "width": 1517,
+   "height": 2000,
+   "bytes": 649373,
+   "sha256": "e7bb9671ca39ae8ebda1077fa8e5eb63dd97c03f19889b7775e412e9236029f6",
+   "placementPt": [
+    58.10324,
+    50.0,
+    495.79352,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 137,
+   "label": "75v",
+   "image": "p137.jpg",
+   "width": 1536,
+   "height": 2000,
+   "bytes": 628898,
+   "sha256": "9693396cdb8c68cefdff735af6a4d941f17b9ff7b562448faff985ea920066d7",
+   "placementPt": [
+    54.99838,
+    50.0,
+    502.00323,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 138,
+   "label": "76r",
+   "image": "p138.jpg",
+   "width": 1482,
+   "height": 2000,
+   "bytes": 637878,
+   "sha256": "2402cec66dded62b5d951ab2642e04a91cb19fe25374ae557b7ba640e8d76217",
+   "placementPt": [
+    63.82266,
+    50.0,
+    484.35468,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 139,
+   "label": "76v",
+   "image": "p139.jpg",
+   "width": 1521,
+   "height": 2000,
+   "bytes": 641301,
+   "sha256": "a202ba47e75f667e8c13882cd1714be1109f4a7b7c9c89d9941ebd81ec145ee9",
+   "placementPt": [
+    57.44957,
+    50.0,
+    497.10086,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 140,
+   "label": "77r",
+   "image": "p140.jpg",
+   "width": 1489,
+   "height": 2000,
+   "bytes": 634969,
+   "sha256": "6684e014f17047697426ec75fd16d815464d5b5429bbfde184997ed40997fa84",
+   "placementPt": [
+    62.67879,
+    50.0,
+    486.64243,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 141,
+   "label": "77v",
+   "image": "p141.jpg",
+   "width": 1548,
+   "height": 2000,
+   "bytes": 633702,
+   "sha256": "bcd054675124a257931fec4456e2a00ccfac0d29ffd84cc1eeba4ac44e3ede99",
+   "placementPt": [
+    53.03745,
+    50.0,
+    505.92511,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 142,
+   "label": "78r",
+   "image": "p142.jpg",
+   "width": 1485,
+   "height": 2000,
+   "bytes": 636099,
+   "sha256": "abdea15ce366e6671f3c0077457a501571b9ee19bba8191bc44ac3c61dbf334d",
+   "placementPt": [
+    63.33243,
+    50.0,
+    485.33514,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 143,
+   "label": "78v",
+   "image": "p143.jpg",
+   "width": 1533,
+   "height": 2000,
+   "bytes": 632598,
+   "sha256": "47baa4ff33a2f6d80c1e5b26fa2560ed4ba59b3c1a05168902893beea7cc9b6c",
+   "placementPt": [
+    55.48863,
+    50.0,
+    501.02274,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 144,
+   "label": "79r",
+   "image": "p144.jpg",
+   "width": 1483,
+   "height": 2000,
+   "bytes": 641621,
+   "sha256": "8eb9fdda3e3041cd8039be1ee612f0f5f285759bbbacb4cacd8675b00361d182",
+   "placementPt": [
+    63.65924,
+    50.0,
+    484.68152,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 145,
+   "label": "79v",
+   "image": "p145.jpg",
+   "width": 1514,
+   "height": 2000,
+   "bytes": 624149,
+   "sha256": "8a0f3761d5f56c193f08e28f3bbcf4ee0a392316558f63a7c09b8aeb18a004ac",
+   "placementPt": [
+    58.59346,
+    50.0,
+    494.81308,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 146,
+   "label": "80r",
+   "image": "p146.jpg",
+   "width": 1496,
+   "height": 2000,
+   "bytes": 647191,
+   "sha256": "ab4d3d1e30af45ea155340df8aff6238685d1f77af8886613132b18dcb2d7fa5",
+   "placementPt": [
+    61.53488,
+    50.0,
+    488.93024,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 147,
+   "label": "80v",
+   "image": "p147.jpg",
+   "width": 1529,
+   "height": 2000,
+   "bytes": 668837,
+   "sha256": "be987c90e815ea1146cf570e487384e3f5886314957d634a0ce691db0f89f5a2",
+   "placementPt": [
+    56.14227,
+    50.0,
+    499.71545,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 148,
+   "label": "81r",
+   "image": "p148.jpg",
+   "width": 1486,
+   "height": 2000,
+   "bytes": 625231,
+   "sha256": "c642c33a56713cd57b91590d156666908820435bebb620eed7eb505a9a771d1a",
+   "placementPt": [
+    63.16902,
+    50.0,
+    485.66196,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 149,
+   "label": "81v",
+   "image": "p149.jpg",
+   "width": 1530,
+   "height": 2000,
+   "bytes": 602055,
+   "sha256": "2fcd2a31498085bd16e3a225e578a62edb07afbafaa83c8beb3b19ad2fac4f94",
+   "placementPt": [
+    55.97887,
+    50.0,
+    500.04227,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 150,
+   "label": "82r",
+   "image": "p150.jpg",
+   "width": 1470,
+   "height": 2000,
+   "bytes": 615235,
+   "sha256": "9a684017a1efb0db9dbb0a4663fb0184a91e0ca2297ca756565e084a679b1cfd",
+   "placementPt": [
+    65.78362,
+    50.0,
+    480.43277,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 151,
+   "label": "82v",
+   "image": "p151.jpg",
+   "width": 1521,
+   "height": 2000,
+   "bytes": 651431,
+   "sha256": "66f452753157d1396ab303bc5896ad35156f2b053ea1d066d2d540f1260da69d",
+   "placementPt": [
+    57.44957,
+    50.0,
+    497.10086,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 152,
+   "label": "83r",
+   "image": "p152.jpg",
+   "width": 1470,
+   "height": 2000,
+   "bytes": 660008,
+   "sha256": "cee96e685154d9f4705b72f1c6033cb94f031876f2f25839eeba537f4d4c5f43",
+   "placementPt": [
+    65.78362,
+    50.0,
+    480.43277,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 153,
+   "label": "83v",
+   "image": "p153.jpg",
+   "width": 1548,
+   "height": 2000,
+   "bytes": 671557,
+   "sha256": "59f92e181ded29e6ef69f513f93c98ddf0bf62f95ddd8bbcc081301d83d1a802",
+   "placementPt": [
+    53.03745,
+    50.0,
+    505.92511,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 154,
+   "label": "84r",
+   "image": "p154.jpg",
+   "width": 1470,
+   "height": 2000,
+   "bytes": 648223,
+   "sha256": "b6610e723ed59a86cf2d9cb6d04c22a663e2218af4d49cc22c21c061b84e5444",
+   "placementPt": [
+    65.78362,
+    50.0,
+    480.43277,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 155,
+   "label": "84v",
+   "image": "p155.jpg",
+   "width": 1535,
+   "height": 2000,
+   "bytes": 687772,
+   "sha256": "16ecd57e701b04241a3d46a90c25676b909579252e37d1307f4c26cb7a3e27e1",
+   "placementPt": [
+    55.1618,
+    50.0,
+    501.67639,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 156,
+   "label": "85r (part) (part of 85-86 foldout)",
+   "image": "p156.jpg",
+   "width": 1482,
+   "height": 2000,
+   "bytes": 588383,
+   "sha256": "55f4ca9ae2098a5da6389d335b8a9cf4ef6b36d4d40a80dbb3db0b7a16f1849c",
+   "placementPt": [
+    63.82266,
+    50.0,
+    484.35468,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 157,
+   "label": "85r (part) 86v (part) (part of 85-86 foldout)",
+   "image": "p157.jpg",
+   "width": 2000,
+   "height": 1003,
+   "bytes": 347810,
+   "sha256": "f1425bd7961a991b98276e1d279f7b105d0d57775e8d784a1c3d25e4c9f58f3f",
+   "placementPt": [
+    50.0,
+    248.44101,
+    512.0,
+    256.76801
+   ]
+  },
+  {
+   "pdfPage": 158,
+   "label": "86v (part) (part of 85-86 foldout)",
+   "image": "p158.jpg",
+   "width": 2000,
+   "height": 1547,
+   "bytes": 574511,
+   "sha256": "1f17a96dd3fb9994f28641230632ab7118fdf275395019b86d31766e2420c3a6",
+   "placementPt": [
+    50.0,
+    178.80902,
+    512.0,
+    396.03198
+   ]
+  },
+  {
+   "pdfPage": 159,
+   "label": "85v and 86r (foldout)",
+   "image": "p159.jpg",
+   "width": 2000,
+   "height": 1834,
+   "bytes": 659501,
+   "sha256": "9218c5ca6b7c4f3d3b976b8a59571a88a00433bcc5bdc58950c82a9d8a621775",
+   "placementPt": [
+    50.0,
+    142.07301,
+    512.0,
+    469.504
+   ]
+  },
+  {
+   "pdfPage": 160,
+   "label": "87r",
+   "image": "p160.jpg",
+   "width": 1470,
+   "height": 2000,
+   "bytes": 551313,
+   "sha256": "4319035226de2cb7c676eb2d64fa1bc3bf956ec393b256bbc218e21fb045b823",
+   "placementPt": [
+    65.78362,
+    50.0,
+    480.43277,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 161,
+   "label": "87v",
+   "image": "p161.jpg",
+   "width": 1565,
+   "height": 2000,
+   "bytes": 634256,
+   "sha256": "8b6e22a5b3fa87fab13ab2b630814dfe72b4a265ca7444ac2f157f3078db272b",
+   "placementPt": [
+    50.25941,
+    50.0,
+    511.48117,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 162,
+   "label": "88r",
+   "image": "p162.jpg",
+   "width": 1453,
+   "height": 2000,
+   "bytes": 531159,
+   "sha256": "9122cf4da0a93566c93021571395c37571bbde6bafefb0e9087e4a752960c2d1",
+   "placementPt": [
+    68.56163,
+    50.0,
+    474.87674,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 163,
+   "label": "88v and 89r",
+   "image": "p163.jpg",
+   "width": 2000,
+   "height": 832,
+   "bytes": 264538,
+   "sha256": "ed984ec0e3ae598c5d9389189c623c89a73dd3bb128719e9475f2153a1e5161a",
+   "placementPt": [
+    50.0,
+    270.32901,
+    512.0,
+    212.99199
+   ]
+  },
+  {
+   "pdfPage": 164,
+   "label": "89v (part)",
+   "image": "p164.jpg",
+   "width": 2000,
+   "height": 1812,
+   "bytes": 613911,
+   "sha256": "61b283976088b50c373449776e04dff5459bd9da95d2c27ee357cbc3d3902a05",
+   "placementPt": [
+    50.0,
+    144.88901,
+    512.0,
+    463.87201
+   ]
+  },
+  {
+   "pdfPage": 165,
+   "label": "89v (part) and 90r",
+   "image": "p165.jpg",
+   "width": 2000,
+   "height": 965,
+   "bytes": 279896,
+   "sha256": "87938765a3091f0cce0a5bb08ae17b7a5aa0230b49b95f283d17184847cbdb78",
+   "placementPt": [
+    50.0,
+    253.30502,
+    512.0,
+    247.03999
+   ]
+  },
+  {
+   "pdfPage": 166,
+   "label": "90r",
+   "image": "p166.jpg",
+   "width": 1459,
+   "height": 2000,
+   "bytes": 558026,
+   "sha256": "d3f51c2a12229107e073646a1391971de214349567d891ea256745bfa73dc0ef",
+   "placementPt": [
+    67.58116,
+    50.0,
+    476.83768,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 167,
+   "label": "90v (part)",
+   "image": "p167.jpg",
+   "width": 1535,
+   "height": 2000,
+   "bytes": 569111,
+   "sha256": "6bec721129fca67d8ab45607d830862ae04b398f69445e3293cde8aa5544adba",
+   "placementPt": [
+    55.1618,
+    50.0,
+    501.67639,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 168,
+   "label": "93r",
+   "image": "p168.jpg",
+   "width": 1447,
+   "height": 2000,
+   "bytes": 550629,
+   "sha256": "8eccc7c8aa0496de5b678ea456cb398abc0e7ecea1198830c0e24f6dfbaeedf1",
+   "placementPt": [
+    69.5421,
+    50.0,
+    472.9158,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 169,
+   "label": "93v",
+   "image": "p169.jpg",
+   "width": 1535,
+   "height": 2000,
+   "bytes": 591004,
+   "sha256": "3111973973fc261c53ca0d72c5396df1d4b5436a27e11ae9064dc7c3e805ec53",
+   "placementPt": [
+    55.1618,
+    50.0,
+    501.67639,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 170,
+   "label": "94r",
+   "image": "p170.jpg",
+   "width": 1453,
+   "height": 2000,
+   "bytes": 551866,
+   "sha256": "4f6351b80b43159a99f9a148f65cf419784eba67fe5a94668c5e5da35d6d2f0f",
+   "placementPt": [
+    68.56163,
+    50.0,
+    474.87674,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 171,
+   "label": "94v and 95r",
+   "image": "p171.jpg",
+   "width": 2000,
+   "height": 995,
+   "bytes": 321868,
+   "sha256": "fd280b354c8507eb15305caae8302906c028270bad41dece5e39514baf87eb07",
+   "placementPt": [
+    50.0,
+    249.46501,
+    512.0,
+    254.72
+   ]
+  },
+  {
+   "pdfPage": 172,
+   "label": "95v (part)",
+   "image": "p172.jpg",
+   "width": 1457,
+   "height": 2000,
+   "bytes": 580906,
+   "sha256": "bf017a44e654e2462b9354fdaad570171495d83361f78afd4f74e55b0ffcfc06",
+   "placementPt": [
+    67.90797,
+    50.0,
+    476.18405,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 173,
+   "label": "95v",
+   "image": "p173.jpg",
+   "width": 1535,
+   "height": 2000,
+   "bytes": 623066,
+   "sha256": "61515322554d2bf83ff3d6e2d6b8211b9f46e4709ab4135fdb51f55522729529",
+   "placementPt": [
+    55.1618,
+    50.0,
+    501.67639,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 174,
+   "label": "96r",
+   "image": "p174.jpg",
+   "width": 1441,
+   "height": 2000,
+   "bytes": 574369,
+   "sha256": "e6c858278de46e6bd0427f2ec88316e5c7932bdf573099f84624de2d4f1ecdd6",
+   "placementPt": [
+    70.52258,
+    50.0,
+    470.95483,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 175,
+   "label": "96v",
+   "image": "p175.jpg",
+   "width": 1546,
+   "height": 2000,
+   "bytes": 595617,
+   "sha256": "8d732cac3c0e6f73d1cde9f2a41a108ac35663e419c0cfac62800af23f2bdd61",
+   "placementPt": [
+    53.36426,
+    50.0,
+    505.27148,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 176,
+   "label": "99r",
+   "image": "p176.jpg",
+   "width": 1435,
+   "height": 2000,
+   "bytes": 562735,
+   "sha256": "a20976525a01e0d0c67b2d4975894eadd58208adfac1913d1dc2d86286ee11f5",
+   "placementPt": [
+    71.50307,
+    50.0,
+    468.99387,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 177,
+   "label": "99v",
+   "image": "p177.jpg",
+   "width": 1516,
+   "height": 2000,
+   "bytes": 665738,
+   "sha256": "267a8a9c81c3e0c3febb948b3863982cf0f51814d3aa2c88589d69d9a45d5b6e",
+   "placementPt": [
+    58.26663,
+    50.0,
+    495.46674,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 178,
+   "label": "100r",
+   "image": "p178.jpg",
+   "width": 1425,
+   "height": 2000,
+   "bytes": 553298,
+   "sha256": "b8bf10ed3993a9be06da66905cb929193ec5c4094033c5f8f1099da75bb44cbd",
+   "placementPt": [
+    73.13719,
+    50.0,
+    465.72562,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 179,
+   "label": "100v and 101r",
+   "image": "p179.jpg",
+   "width": 2000,
+   "height": 992,
+   "bytes": 348803,
+   "sha256": "ad3d52d587fadd56d7d63e12079aefac034015becd97962c3938f5d1d00a2dc1",
+   "placementPt": [
+    50.0,
+    249.84901,
+    512.0,
+    253.952
+   ]
+  },
+  {
+   "pdfPage": 180,
+   "label": "101v (part)",
+   "image": "p180.jpg",
+   "width": 1428,
+   "height": 2000,
+   "bytes": 594394,
+   "sha256": "9a77a98723337e04ecaec34319e5529cb26803beb5a6c8b53a4b6a339bb82859",
+   "placementPt": [
+    72.64694,
+    50.0,
+    466.70612,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 181,
+   "label": "101v (part) and 102r",
+   "image": "p181.jpg",
+   "width": 2000,
+   "height": 945,
+   "bytes": 317131,
+   "sha256": "06a7e2e0d152b0b380e7250c4ef53a65cf693bf1f16836deef20dc31c455519f",
+   "placementPt": [
+    50.0,
+    255.86502,
+    512.0,
+    241.92
+   ]
+  },
+  {
+   "pdfPage": 182,
+   "label": "102v (part)",
+   "image": "p182.jpg",
+   "width": 1571,
+   "height": 2000,
+   "bytes": 614474,
+   "sha256": "e8a7e3ebd2f2f62f1560a537c6e1ad716a78b2cb706931f1cdd532547bc77fa8",
+   "placementPt": [
+    49.27896,
+    50.0,
+    513.44208,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 183,
+   "label": "102v (part)",
+   "image": "p183.jpg",
+   "width": 1535,
+   "height": 2000,
+   "bytes": 582322,
+   "sha256": "189541b79dbb6c7d4e50b165db9ce82943be0afe5cb32bc45d8a65f029c718b8",
+   "placementPt": [
+    55.1618,
+    50.0,
+    501.67639,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 184,
+   "label": "103r",
+   "image": "p184.jpg",
+   "width": 1413,
+   "height": 2000,
+   "bytes": 584259,
+   "sha256": "b4173efe13da78f3f818307dbda67ea54e8eb6553317de9b069d78d8af9ef3d9",
+   "placementPt": [
+    75.09813,
+    50.0,
+    461.80374,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 185,
+   "label": "103v",
+   "image": "p185.jpg",
+   "width": 1494,
+   "height": 2000,
+   "bytes": 645179,
+   "sha256": "9f852219c559811b9e2674a2b226690a5c27cc92935ec9bc5da1a8d016c0ec30",
+   "placementPt": [
+    61.86172,
+    50.0,
+    488.27655,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 186,
+   "label": "104r",
+   "image": "p186.jpg",
+   "width": 1405,
+   "height": 2000,
+   "bytes": 628665,
+   "sha256": "0564902be189c047afd52bed7ef96b478b60c13abea5080c2c5a071845b33c44",
+   "placementPt": [
+    76.40543,
+    50.0,
+    459.18915,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 187,
+   "label": "104v",
+   "image": "p187.jpg",
+   "width": 1482,
+   "height": 2000,
+   "bytes": 626186,
+   "sha256": "89cd9a4e8af87cb402da2d7c2e9d92530334e4ca195dc49aab1b1c79cc916754",
+   "placementPt": [
+    63.82266,
+    50.0,
+    484.35468,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 188,
+   "label": "105r",
+   "image": "p188.jpg",
+   "width": 1412,
+   "height": 2000,
+   "bytes": 611049,
+   "sha256": "9787876a76da9fec29d027df327e603e1e4fe23a6c0f9cbcacdf96ecf83f92a1",
+   "placementPt": [
+    75.26155,
+    50.0,
+    461.4769,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 189,
+   "label": "105v",
+   "image": "p189.jpg",
+   "width": 1439,
+   "height": 2000,
+   "bytes": 576269,
+   "sha256": "b019e84609c8f9af6014b08a1bdfd3bda241dde50979c970513e8015cb75255c",
+   "placementPt": [
+    70.8494,
+    50.0,
+    470.30121,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 190,
+   "label": "106r",
+   "image": "p190.jpg",
+   "width": 1392,
+   "height": 2000,
+   "bytes": 587021,
+   "sha256": "411d1559d70cb375aebc6d9b67e90924b7eefcd34b9409e8666b017f8881c73c",
+   "placementPt": [
+    78.5298,
+    50.0,
+    454.9404,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 191,
+   "label": "106v",
+   "image": "p191.jpg",
+   "width": 1444,
+   "height": 2000,
+   "bytes": 566440,
+   "sha256": "1ee4ab8ba2c9e5fda93f0ed41318a64dca2cd5e193462c67152b8ba254a81f31",
+   "placementPt": [
+    70.03233,
+    50.0,
+    471.93533,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 192,
+   "label": "107r",
+   "image": "p192.jpg",
+   "width": 1395,
+   "height": 2000,
+   "bytes": 564264,
+   "sha256": "96e3a6bd4fec493fc0800eb06bfcf3ae13eb3cc974fb64b2582dee719cddeacd",
+   "placementPt": [
+    78.03955,
+    50.0,
+    455.9209,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 193,
+   "label": "107v",
+   "image": "p193.jpg",
+   "width": 1455,
+   "height": 2000,
+   "bytes": 630082,
+   "sha256": "e1110b68ff75ba50ef7b762eaa9bffca10361e8351e6268909832a98967e78be",
+   "placementPt": [
+    68.2348,
+    50.0,
+    475.5304,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 194,
+   "label": "108r",
+   "image": "p194.jpg",
+   "width": 1395,
+   "height": 2000,
+   "bytes": 633071,
+   "sha256": "8de6c3370895b7a07732b1be3fe5ee8153317ce5a58c2fd9d4eebf006b8240b4",
+   "placementPt": [
+    78.03955,
+    50.0,
+    455.9209,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 195,
+   "label": "108v",
+   "image": "p195.jpg",
+   "width": 1430,
+   "height": 2000,
+   "bytes": 643838,
+   "sha256": "403e2878dfb5277844a1c72a7b56f5e61418f288889742adc5856f8ad060e3cd",
+   "placementPt": [
+    72.32013,
+    50.0,
+    467.35974,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 196,
+   "label": "111r",
+   "image": "p196.jpg",
+   "width": 1386,
+   "height": 2000,
+   "bytes": 613971,
+   "sha256": "822967f164244061257cd4a3dfbb772021d9be3a4ca851b2fe672ef3a7cdde00",
+   "placementPt": [
+    79.51025,
+    50.0,
+    452.97949,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 197,
+   "label": "111v",
+   "image": "p197.jpg",
+   "width": 1442,
+   "height": 2000,
+   "bytes": 653665,
+   "sha256": "d2dd5386797cff25130898f2e3369679b917806ac79410b1097cf84ae4662503",
+   "placementPt": [
+    70.35916,
+    50.0,
+    471.28168,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 198,
+   "label": "112r",
+   "image": "p198.jpg",
+   "width": 1374,
+   "height": 2000,
+   "bytes": 562749,
+   "sha256": "48e09b4d15dbf9f3f7478e494830c57892efd3e6069f11374d26a82cef1f4d1f",
+   "placementPt": [
+    81.47122,
+    50.0,
+    449.05756,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 199,
+   "label": "112v",
+   "image": "p199.jpg",
+   "width": 1441,
+   "height": 2000,
+   "bytes": 535726,
+   "sha256": "2de12771e7022f9a632beb663a3e10f96fc185cac19682e3e3ed5efd65e83470",
+   "placementPt": [
+    70.52258,
+    50.0,
+    470.95483,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 200,
+   "label": "113r",
+   "image": "p200.jpg",
+   "width": 1364,
+   "height": 2000,
+   "bytes": 543549,
+   "sha256": "babfa680c6a4e77ecab8a7dbe35ff7da5d775ddad135fad3e4f4047b61c83aef",
+   "placementPt": [
+    83.10535,
+    50.0,
+    445.78931,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 201,
+   "label": "113v",
+   "image": "p201.jpg",
+   "width": 1442,
+   "height": 2000,
+   "bytes": 611117,
+   "sha256": "0345fc38b644e23fa66880e9d7539008511e95ffd7f204cf72eab5139f6c01c0",
+   "placementPt": [
+    70.35916,
+    50.0,
+    471.28168,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 202,
+   "label": "114r",
+   "image": "p202.jpg",
+   "width": 1373,
+   "height": 2000,
+   "bytes": 556016,
+   "sha256": "9072e1db1456b16721cf81541b08087b51baaf341b35979d4d2f84360259d38a",
+   "placementPt": [
+    81.63463,
+    50.0,
+    448.73074,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 203,
+   "label": "114v",
+   "image": "p203.jpg",
+   "width": 1445,
+   "height": 2000,
+   "bytes": 609837,
+   "sha256": "92b9e445902ea6eec7d5fcd85500055d64186be55d828c59896ac4bea3bda951",
+   "placementPt": [
+    69.86893,
+    50.0,
+    472.26215,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 204,
+   "label": "115r",
+   "image": "p204.jpg",
+   "width": 1365,
+   "height": 2000,
+   "bytes": 538656,
+   "sha256": "ba864e8a890b2a284da25eb2120920f52d8963f8cdf5ef20639a81811623d55a",
+   "placementPt": [
+    82.94193,
+    50.0,
+    446.11615,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 205,
+   "label": "115v",
+   "image": "p205.jpg",
+   "width": 1448,
+   "height": 2000,
+   "bytes": 579058,
+   "sha256": "d0483bf06a1a0a79681342b4f81d6c5de8e44d5ac15c2ba19a14c51f973558c5",
+   "placementPt": [
+    69.37869,
+    50.0,
+    473.24261,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 206,
+   "label": "116r",
+   "image": "p206.jpg",
+   "width": 1351,
+   "height": 2000,
+   "bytes": 543124,
+   "sha256": "4ee97ddcfd2a17f20d3ac13155d8547107b9b8534c2f2f374f833fd35a91a4be",
+   "placementPt": [
+    85.22971,
+    50.0,
+    441.54059,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 207,
+   "label": "116v",
+   "image": "p207.jpg",
+   "width": 1453,
+   "height": 2000,
+   "bytes": 462387,
+   "sha256": "beba24f18fc549744f93ce4b7d9dbc6fa0d41bb565146d268fdf71523e520cc3",
+   "placementPt": [
+    68.56163,
+    50.0,
+    474.87674,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 208,
+   "label": "[Back flyleaf recto]",
+   "image": "p208.jpg",
+   "width": 1357,
+   "height": 2000,
+   "bytes": 378698,
+   "sha256": "9872cfa4906b553c49ab681867664d0bdfeacde2ad49e46b097cf32d39850e59",
+   "placementPt": [
+    84.24924,
+    50.0,
+    443.50153,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 209,
+   "label": "[Back flyleaf verso-inside back cover]",
+   "image": "p209.jpg",
+   "width": 2000,
+   "height": 1431,
+   "bytes": 383219,
+   "sha256": "fe26b840c7670adc1d631688844b3810f52ffd6c31c62382972fff3de4c9cecd",
+   "placementPt": [
+    50.0,
+    193.65701,
+    512.0,
+    366.336
+   ]
+  },
+  {
+   "pdfPage": 210,
+   "label": "[Head]",
+   "image": "p210.jpg",
+   "width": 2000,
+   "height": 863,
+   "bytes": 343079,
+   "sha256": "5651a2a7f0aa4f6a61e88028e1e4cb5dee3fab7f97df427932c3d402fcdaa07e",
+   "placementPt": [
+    50.0,
+    266.36102,
+    512.0,
+    220.92801
+   ]
+  },
+  {
+   "pdfPage": 211,
+   "label": "[Tail]",
+   "image": "p211.jpg",
+   "width": 2000,
+   "height": 861,
+   "bytes": 335876,
+   "sha256": "b8181a77f6e21482f45ee0e83b20e323e2ad819d8608acd5400bdf491db4d8c2",
+   "placementPt": [
+    50.0,
+    266.617,
+    512.0,
+    220.41602
+   ]
+  },
+  {
+   "pdfPage": 212,
+   "label": "[Fore-edge]",
+   "image": "p212.jpg",
+   "width": 654,
+   "height": 2000,
+   "bytes": 275186,
+   "sha256": "fe3c38b31abb7cfac79031312d06750dad1763a1b11e2c6e4cc8f96dfafd9287",
+   "placementPt": [
+    199.12823,
+    50.0,
+    213.74355,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 213,
+   "label": "[Spine]",
+   "image": "p213.jpg",
+   "width": 537,
+   "height": 2000,
+   "bytes": 166314,
+   "sha256": "c55739cbb55d9ce1d6cfafeb621ef5917319e632d53e5ceb52da6253444a2832",
+   "placementPt": [
+    218.24748,
+    50.0,
+    175.50504,
+    653.65002
+   ]
+  },
+  {
+   "pdfPage": 214,
+   "label": "[Back cover]",
+   "image": "p214.jpg",
+   "width": 1497,
+   "height": 2000,
+   "bytes": 457372,
+   "sha256": "4e56ec038bf79c6c72475a0e2d40c8c0c0f6aba3efffc41d9999131f26295b90",
+   "placementPt": [
+    61.37148,
+    50.0,
+    489.25705,
+    653.65002
+   ]
+  }
+ ]
+}
